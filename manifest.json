@@ -3,6 +3,6 @@
   "description": "Garde les messages supprimés et modifiés tant que l'appli est ouverte",
   "authors": [{ "name": "Folixou", "id": "0" }],
   "main": "index.js",
-  "hash": "d9352d674da4846e9bcb4b722f2cc13fb09fb4c8b6dc48f4eae9d390f783845b",
+  "hash": "d0b2c19173da1170ceb7d2bfd4e5ccbb10edf23754dd669c729b30c273860533",
   "vendetta": { "icon": "TrashIcon" }
 }
